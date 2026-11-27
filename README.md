@@ -2,6 +2,11 @@
 
 Herramienta de **Spec-Driven Development** basada en [Claude Code](https://claude.com/claude-code), con un orquestador que coordina subagentes.
 
+## Requisitos
+
+- [Claude Code](https://claude.com/claude-code)
+- Python 3.8+ (solo para leer `.docx`; no necesita librerías extra)
+
 ## Cómo se usa
 
 1. Clona el repositorio y entra en la carpeta:

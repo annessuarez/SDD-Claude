@@ -4,3 +4,6 @@ Thumbs.db
 
 # Claude Code local
 .claude/settings.local.json
+
+# Ficheros temporales de /empezar (imágenes extraídas de docx)
+specs/.cache/
